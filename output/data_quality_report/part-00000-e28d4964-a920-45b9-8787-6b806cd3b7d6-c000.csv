@@ -1,0 +1,2 @@
+tpep_pickup_datetime_Missing,tpep_dropoff_datetime_Missing,PULocationID_Missing,DOLocationID_Missing,fare_amount_Missing,total_amount_Missing,trip_distance_Missing,passenger_count_Missing,Negative_Fare,Invalid_Distance,Invalid_Trip_Times,Invalid_Passenger_Count
+0,0,0,0,0,0,0,1324730,15804,153865,53808,12156
